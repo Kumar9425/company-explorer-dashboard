@@ -1,31 +1,28 @@
 function CompanyCard({ company }) {
   return (
-    <div
-      style={{
-        minWidth: "250px",
-        border: "1px solid #ddd",
-        borderRadius: "10px",
-        padding: "15px",
-        margin: "10px",
-        boxShadow: "0 2px 5px rgba(0,0,0,0.1)"
-      }}
-    >
-      <h2>{company.companyName}</h2>
+    <div className="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 h-full">
+      <h2 className="text-blue-600 text-xl font-bold mb-4">
+        {company.companyName}
+      </h2>
 
-      <p>
-        <strong>Industry:</strong> {company.industry}
+      <p className="mb-1 text-slate-700">
+        <span className="font-semibold text-slate-900">Industry:</span>{" "}
+        {company.industry}
       </p>
 
-      <p>
-        <strong>Employees:</strong> {company.employees}
+      <p className="mb-1 text-slate-700">
+        <span className="font-semibold text-slate-900">Employees:</span>{" "}
+        {company.employees?.toLocaleString()}
       </p>
 
-      <p>
-        <strong>Country:</strong> {company.country}
+      <p className="mb-1 text-slate-700">
+        <span className="font-semibold text-slate-900">Country:</span>{" "}
+        {company.country}
       </p>
 
-      <p>
-        <strong>City:</strong> {company.city}
+      <p className="text-slate-700">
+        <span className="font-semibold text-slate-900">City:</span>{" "}
+        {company.city}
       </p>
     </div>
   );
